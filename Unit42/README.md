@@ -1,6 +1,6 @@
 ## Initial preparation
 
-To download the file, we can unzip it with 7zip in windows, or `7zip x 'file'` in Linux
+To download the file, we can unzip it with 7zip in windows, or `7z x 'file'` in Linux
 
 ## Questions:
 
